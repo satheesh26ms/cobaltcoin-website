@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CaboltCoin | Official Website</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar (we'll build next) -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">CaboltCoin</div>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#statics">Static</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#vision">Vision</a></li>
+          <li><a href="./buy-guide.html">How to Buy</a></li>
+          <li><a href="#chain">Chain</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <!-- Left Side -->
+        <div class="hero-text">
+          <h1>
+            Welcome to <span>CaboltCoin</span>,<br />
+            The Future of Crypto
+          </h1>
+          <p>
+            CaboltCoin is a next-generation digital currency designed to be
+            secure, transparent, and community-driven — built for the future of
+            decentralized finance.
+          </p>
+          <a href="./buy-guide.html" class="btn" id="buyBtn">Buy Now</a>
+        </div>
+
+        <!-- Right Side -->
+        <div class="hero-visual">
+          <!-- Option 1: Image -->
+          <img
+            src="assets/2.png"
+            class="rotating-img"
+            alt="Crypto Illustration"
+          />
+
+          <!-- Option 2 (later): Animation / Lottie -->
+        </div>
+      </div>
+    </section>
+
+    <section class="price-section">
+      <h2 class="section-title">Current Price & Future Vision</h2>
+      <p class="section-subtitle">
+        Live market snapshot combined with CaboltCoin’s long-term growth vision
+      </p>
+
+      <div class="price-container">
+        <!-- Price Card -->
+        <div class="price-card">
+          <span class="live-dot"></span>
+          <h3>CaboltCoin (CBT)</h3>
+          <h1 id="price">$0.001</h1>
+          <p class="price-change">Early Stage · High Growth Potential</p>
+        </div>
+
+        <!-- Chart Card -->
+        <div class="chart-card">
+          <canvas id="priceChart"></canvas>
+          <p class="chart-note">
+            *Projected future value based on CaboltCoin roadmap
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="statics">
+      <div class="stats-container">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-user"></i></div>
+          <h2>3M</h2>
+          <p>Total Users</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-coins"></i></div>
+          <h2>450M</h2>
+          <p>Total Coins</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fa-solid fa-square-poll-vertical"></i>
+          </div>
+          <h2>2B</h2>
+          <p>Market Cap</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+          </div>
+          <h2>750%</h2>
+          <p>Return in 1 Year</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <h2 class="about-heading">About CaboltCoin</h2>
+      <hr />
+      <div class="about-container">
+        <div class="about-image">
+          <img src="assets/1.png" alt="CaboltCoin Info" />
+        </div>
+        <div class="about-text">
+          <p>
+            CaboltCoin is a next-generation cryptocurrency built on a secure and
+            transparent blockchain. It ensures fast, decentralized transactions
+            while maintaining complete data integrity.
+          </p>
+          <p>
+            Security is our top priority — CaboltCoin uses advanced
+            cryptographic techniques to protect every transaction and wallet.
+            With a strong community and scalable architecture, CaboltCoin is
+            designed for long-term growth and adoption.
+          </p>
+          <p>
+            Built entirely on blockchain technology, CaboltCoin guarantees
+            immutability, transparency, and decentralization, making it a
+            reliable choice for the future of digital finance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision" id="vision">
+      <div class="vision-container">
+        <h2>Our Vision</h2>
+        <hr />
+        <p>
+          " CaboltCoin was created to empower people with a secure, transparent,
+          and decentralized digital currency. Our mission is to make
+          cryptocurrency accessible to everyone, ensuring fast and reliable
+          transactions while maintaining trust and integrity. Built on
+          blockchain technology, CaboltCoin combines security, transparency, and
+          scalability to support long-term adoption shaping the future of
+          digital finance for individuals and businesses worldwide. "
+        </p>
+      </div>
+    </section>
+
+    <!-- Blockchain Illustration -->
+    <section class="blockchain-illustration" id="chain">
+      <img
+        src="assets/High-tech digital il.png"
+        alt="Blockchain Illustration"
+      />
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- About -->
+        <div class="footer-column">
+          <h3>CaboltCoin</h3>
+          <p>
+            Empowering the future of digital finance with a secure, transparent,
+            and decentralized cryptocurrency.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="./buy-guide.html">How to Buy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <p>Email: support@caboltcoin.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 CaboltCoin. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/index.js"></script>
+  </body>
+</html>
